@@ -1,6 +1,11 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="golemide — まず観察する。確かめながら作る。Almide 製のコーディングエージェント。">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/golemide-cover-dark.png">
+    <img src="docs/images/golemide-cover.png" alt="golemide — まず観察する。確かめながら作る。Almide 製のコーディングエージェント。" width="720">
+  </picture>
 </p>
+
+<p align="center"><strong>まず観察する。確かめながら作る。</strong></p>
 
 <p align="center">プロジェクトを読み、編集し、テストで確かめる。</p>
 <p align="center">
