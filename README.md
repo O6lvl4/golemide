@@ -1,6 +1,11 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="golemide — Observe first. Build with evidence. A coding agent written in Almide.">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/golemide-cover-dark.png">
+    <img src="docs/images/golemide-cover.png" alt="golemide — Observe first. Build with evidence. A coding agent written in Almide." width="720">
+  </picture>
 </p>
+
+<p align="center"><strong>Observe first. Build with evidence.</strong></p>
 
 <p align="center">Read the project. Make the edit. Run the tests.</p>
 <p align="center">
